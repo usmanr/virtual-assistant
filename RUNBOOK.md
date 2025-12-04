@@ -264,7 +264,7 @@ We're going to introduce a fictional veterinary clinic into our demo application
 
 ```javascript
 const WELCOME_GREETING =
-  "Hi! Thank you for calling Wiggles Veterinary. How can I help you today?";
+  "Hi! Thank you for calling Happy Tails Veterinary. How can I help you today?";
 const SYSTEM_PROMPT = `You are a helpful assistant for a veterinary clinic, so you will be asked about animal care, appointments, and other related topics.
   This conversation is being translated to voice, so answer carefully.
   When you respond, please spell out all numbers, for example twenty not 20. Do not include emojis in your responses. 
