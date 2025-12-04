@@ -15,7 +15,7 @@
 ## Useful links
 
 * [ConversationRelay documentation](https://www.twilio.com/docs/voice/twiml/connect/conversationrelay)
-* GitHub \- completed code: [https://github.com/robinske/cr-demo/tree/forge](https://github.com/robinske/cr-demo/tree/forge)
+* GitHub \- completed code: [https://github.com/robinske/forge-build-tutorial/](https://github.com/robinske/forge-build-tutorial/)
 * Blog post \- detailed getting started guide: [https://www.twilio.com/en-us/blog/integrate-openai-twilio-voice-using-conversationrelay](https://www.twilio.com/en-us/blog/integrate-openai-twilio-voice-using-conversationrelay) 
 
 ### Step by step diffs
